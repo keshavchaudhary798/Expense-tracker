@@ -69,10 +69,7 @@ const SignUp = () => {
       const { token, user } = response.data;
 
       if (token) {
-        localStorage.setItem("token", token);
-        updateUser(user);
-        console.log("Token saved. User updated Navigating");
-        navigate("/dashboard");
+        navigate("/login");
       }
     } catch (error) {
       console.error("Registration error:", error);

@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# User uploaded files
+uploads/*
+!uploads/.gitkeep
